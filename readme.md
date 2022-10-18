@@ -11,7 +11,7 @@
 
 <br>
 
-<img src="todo-preview.jpg" alt="Drawing app preview" />
+<img src="todo-preview.jpg" alt="Todo app preview" />
 
 <br>
 <br>
