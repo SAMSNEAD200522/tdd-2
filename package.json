@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "deploy": "gh-pages -d dist",
-    "compileSass": "sass -w scss/main.scss dist/css/main.css --style expanded"
+    "compileSass": "sass -w scss/main.scss dist/css/main.css --style expanded",
+    "test": "jest --coverage",
+    "test:watch": "jest --watchAll"
   },
   "keywords": [],
   "author": "",
@@ -14,5 +16,8 @@
   "dependencies": {
     "gh-pages": "^3.2.3",
     "sass": "^1.43.5"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
   }
 }
